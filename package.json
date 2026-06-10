@@ -14,10 +14,13 @@
     "@hookform/resolvers": "^5.2.2",
     "axios": "^1.15.2",
     "express": "^5.2.1",
+    "pg": "^8.21.0",
+    "pg-hstore": "^2.3.4",
     "prop-types": "^15.8.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-hook-form": "^7.74.0",
+    "sequelize": "^6.37.8",
     "styled-components": "^6.4.1",
     "yup": "^1.7.1"
   },
@@ -37,6 +40,7 @@
     "globals": "^16.5.0",
     "nodemon": "^2.0.20",
     "prettier": "^3.8.3",
+    "sequelize-cli": "^6.6.5",
     "vite": "^7.3.2"
   },
   "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
